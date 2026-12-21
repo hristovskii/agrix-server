@@ -1,0 +1,57 @@
+{
+  "query": {
+    "images": ["b7e2d4f6a8c0e1f3a5b7c9d1e3f5a7b9"],
+    "organs": ["leaf"],
+    "includeRelatedImages": true,
+    "noReject": false
+  },
+  "language": "en",
+  "results": [
+    {
+      "name": "PHYTIN",
+      "score": 0.78113,
+      "description": "Phytophthora infestans (late blight)",
+      "images": [
+        {
+          "organ": "leaf",
+          "author": "Wikimedia Commons",
+          "license": "cc-by-sa",
+          "date": { "timestamp": 1702309142589, "string": "December 11, 2023" },
+          "url": {
+            "o": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Late_blight_on_potato_leaf_2.jpg",
+            "m": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Late_blight_on_potato_leaf_2.jpg",
+            "s": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Late_blight_on_potato_leaf_2.jpg"
+          },
+          "citation": "Wikimedia Commons / Pl@ntNet, cc-by-sa"
+        }
+      ]
+    },
+    {
+      "name": "ALTESO",
+      "score": 0.11824,
+      "description": "Alternaria solani (early blight)",
+      "images": [
+        {
+          "organ": "leaf",
+          "author": "Wikimedia Commons",
+          "license": "cc-by-sa",
+          "date": { "timestamp": 1702309142589, "string": "December 11, 2023" },
+          "url": {
+            "o": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alternaria_solani_-_leaf_lesions.jpg",
+            "m": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alternaria_solani_-_leaf_lesions.jpg",
+            "s": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alternaria_solani_-_leaf_lesions.jpg"
+          },
+          "citation": "Wikimedia Commons / Pl@ntNet, cc-by-sa"
+        }
+      ]
+    },
+    {
+      "name": "SEPTLY",
+      "score": 0.04317,
+      "description": "Septoria lycopersici (Septoria leaf spot)",
+      "images": []
+    }
+  ],
+  "version": "2025-08-08 (7.4)",
+  "remainingIdentificationRequests": 496
+}
